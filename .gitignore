@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/.env
+backend/labels.txt
+
+# Your model weights
+backend/models/*.onnx
+backend/models/*.pt
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.env.local
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

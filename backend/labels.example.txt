@@ -1,0 +1,5 @@
+# Rename this file to labels.txt and list your class names, one per line, in training order.
+# Lines starting with # are ignored.
+person
+car
+dog
